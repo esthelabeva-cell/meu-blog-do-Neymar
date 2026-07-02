@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <style>
+        header {
+            background-color: #183C63;
+            color: #FFFFFF;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+
+        main {
+            background-color: #FFFFFF;
+            color: #183C63;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+        article{
+            display: flex;
+        }
+
+        img {
+            width: 80px;
+            height: 80px;
+        }
+
+        .artigo-autor {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Meu blog Neymar</h1>
+        <p>Vou compartilhar conhecimentos sobre o Neymar>/p>
+    </header>
+    <main>
+        <article>
+            <img src="neymar.jpg"
+                alt="Logotipo conceitual de tecnologia e educação: um livro aberto de onde emerge um cérebro digital brilhante, cercado por ícones de Wi-Fi, circuitos e lâmpada de ideia. Cores em tons de azul e branco.">
+            <div>
+                <h2>Meu primeiro post</h2>
+                <p class="artigo-autor">Por: Esthela</p>
+                <p>Boas-vindas ao meu novo blog!Neymar da Silva Santos Júnior (Mogi das Cruzes, 5 de fevereiro de 1992) é um dos maiores futebolistas brasileiros. Revelado pelo Santos em 2009, fez história no Barcelona ao vencer a Champions League (2015). Em 2017, transferiu-se para o PSG na transação mais cara da história. Pela Seleção, conquistou o ouro olímpico (2016).</p>
+                <button>❤️ <span>0</span></button>
+                <button>👍 <span>0</span></button>
+            </div>
+        </article>
+        <article>
+            <img src="images (10).jpeg"
+                alt="Logotipo conceitual de tecnologia e educação: um livro aberto de onde emerge um cérebro digital brilhante, cercado por ícones de Wi-Fi, circuitos e lâmpada de ideia. Cores em tons de azul e branco.">
+            <div>
+                <h2>Meu segundo post</h2>
+                <p class="artigo-autor">Por: Esthela</p>
+                <p>Boas-vindas ao meu novo blog! Neymar está integrado ao elenco da Seleção Brasileira na Copa do Mundo de 2026, sob o comando do técnico Carlo Ancelotti . Após se recuperar de uma lesão na panturrilha, o camisa 10 entrou em campo na vitória por 3 a 0 contra a Escócia , mas permaneceu no banco nas oitavas de final contra o Japão.</p>
+                <button>❤️ <span>0</span></button>
+                <button>👍 <span>0</span></button>
+            </div>
+        </article>
+    </main>
+</body>
+<script>
+    const botoes = document.querySelectorAll("button");
+
+    botoes.forEach(function (botao) {
+        let curtiu = false;
+        botao.addEventListener("click", botaoClicado);
+        function botaoClicado() {
+            console.log("fui clicado");
+            let texto = botao.querySelector("span");
+            if (curtiu === false){
+                texto.textContent++;
+                curtiu = true;
+            } else{
+                texto.textContent--;
+                curtiu = false;
+            }
+        }
+    })
+
+
+</script>
+
+</html>
